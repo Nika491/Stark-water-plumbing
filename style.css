@@ -154,11 +154,32 @@ article p {
 }
 
 
+.cards-section {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+    padding: 0 100px;
+}
+
 .cards-article {
-    width: 500px;
+    position: relative;
+    width: 100%;
     height: 400px;
+    border-radius: 20px;
     background-color: #FF5706;
-    margin: 80px;
+    margin: 80px 0;
+}
+
+.cards-section .cards-article:nth-child(4) {
+    margin-top: -90px;
+}
+
+.cards-section .cards-article:nth-child(5) {
+    margin-top: -90px;
+}
+
+.cards-section .cards-article:nth-child(6) {
+    margin-top: -90px;
 }
 
 
@@ -166,9 +187,33 @@ article p {
     font-size: 30px;
     margin-left: 30px;
     padding-top: 20px;
+    height: 108px;
 }
 
 .cards2-p {
-    position: left;
-    right: 50px;
+    position: absolute;
+    left: 30px;
+    right: 20px;
+    bottom: 92px;
+    margin: 0;
+}
+
+.Book-Now {
+    width: 200px;
+    height: 40px;
+    border-radius: 15px;
+    position: absolute;
+    left: 20px;
+    bottom: 32px;
+    background-color: black;
+}
+
+
+.Book-Now {
+    border-color: black;
+    color: #FF5706;
+}
+
+.Book-Now:hover {
+    text-decoration: underline #FF5706;
 }
