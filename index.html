@@ -16,7 +16,7 @@
             <p>STARK WATER<br>PLUMBING</p>
         </article>
 
-        <div class="bg-h1">
+        <div class="bg-h1" id="request-service-top">
             <h1>REQUEST SERVICE</h1>
         </div>
 
@@ -26,5 +26,38 @@
             <li>Contact</li>
         </ul>
     </nav>
+
+    <article class="left-and-right">
+        <div class="hero-copy">
+            <p class="left-and-right-p1">Skill That Flows Through Generations</p>
+            <p class="left-and-right-p2">Enduring plumbing solutions built on a foundation<br>of trust and quality workmanship.</p>
+            <button id="left-right-button" class="request-service-button-left-and-right" type="button">REQUEST SERVICE</button>
+        </div>
+
+        <article class="img1">
+            <img src="assets/Pipe Wrench.avif" alt="მილის გასაღები">
+        </article>
+    </article>
+
+    <script>
+        document.getElementById("left-right-button").addEventListener("click", function () {
+            document.getElementById("request-service-top").scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        });
+    </script>
+
+    <div class="cards">
+        <h2 class="cards-h2">Our Plumbing Expertise</h2>
+        <p class="cards-p">From urgent leaks to planned installations, our certified expertise<br>covers all your plumbing needs with precision and care.</p>
+
+        <section class="cards-section">
+            <article class="cards-article">
+                <h2 class="cards2-h2">EMERGENCY<br>REPAIRS</h2>
+                <p class="cards2-p">Rapid response for burst pipes, severe leaks, and urgent drainage failures when you need us most.</p>
+            </article>
+        </section>
+    </div>
 </body>
 </html>
