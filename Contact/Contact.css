@@ -1,0 +1,138 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pipe {
+    width: 1700px;
+    height: 500px;
+    object-fit: cover;
+}
+
+.Lets-Solve-Your, .Plumbing-Problems {
+    font-size: 100px;
+    position: relative;
+    top: -450px;
+    left: 350px;
+}
+
+.Plumbing-Problems {
+    margin-left: -50px;
+}
+
+.plumbing-p {
+    font-size: 25px;
+    position: relative;
+    top: -450px;
+    left: 490px;
+}
+
+.plumbing-p2 {
+    font-size: 25px;
+    position: relative;
+    top: -450px;
+    left: 700px;
+}
+
+.contact-form {
+    width: 920px;
+    margin: -420px auto 20px;
+    padding: 80px 42px 38px;
+    border-radius: 40px;
+    background-color: #ff5706;
+}
+
+.contact-form h2 {
+    margin: 0 0 26px;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 400;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 40px;
+    row-gap: 24px;
+}
+
+.field {
+    display: block;
+}
+
+.field span {
+    display: block;
+    margin-bottom: 28px;
+    font-size: 27px;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    height: 58px;
+    border: 0;
+    border-bottom: 1px solid #4b1907;
+    border-radius: 0;
+    outline: 0;
+    background: transparent;
+    color: #111;
+    font-size: 20px;
+}
+
+.phone-control {
+    display: flex;
+    align-items: center;
+    height: 58px;
+    border-bottom: 1px solid #4b1907;
+}
+
+.phone-prefix {
+    flex: 0 0 auto;
+    margin: 0 10px 0 0 !important;
+    font-size: 20px !important;
+}
+
+.phone-control input {
+    border: 0;
+}
+
+.service-field {
+    grid-column: 1 / -1;
+}
+
+.service-field span {
+    margin-top: -5px;
+    margin-bottom: 10px;
+}
+
+.field select {
+    appearance: none;
+    background-image:
+        linear-gradient(45deg, transparent 50%, #333 50%),
+        linear-gradient(135deg, #333 50%, transparent 50%);
+    background-position:
+        calc(100% - 20px) 25px,
+        calc(100% - 12px) 25px;
+    background-size: 8px 8px;
+    background-repeat: no-repeat;
+    padding-right: 36px;
+}
+
+.request-call-button {
+    width: 100%;
+    height: 52px;
+    margin-top: 32px;
+    border: 0;
+    border-radius: 26px;
+    background-color: #0a0a0a;
+    color: #ff5706;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.request-call-button:hover {
+    background-color: #ff5706;
+    color: black;
+}
