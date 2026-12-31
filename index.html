@@ -12,8 +12,8 @@
     <nav>
         
         <article class="icon-and-p">
-            <i class="logo-icon" aria-label="Stark Water Plumbing">S</i>
-            <p>STARK WATER<br>PLUMBING</p>
+            <a href="index.html"><i class="logo-icon" aria-label="Stark Water Plumbing">S</i></a>
+            <a href="index.html"><p>STARK WATER<br>PLUMBING</p></a>
         </article>
 
         <div class="bg-h1" id="request-service-top">
@@ -39,16 +39,7 @@
         </article>
     </article>
 
-    <script>
-        document.getElementById("left-right-button").addEventListener("click", function () {
-            document.getElementById("request-service-top").scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-        });
-    </script>
-
-    <div class="cards">
+    <div class="cards" id="plumbing-services">
         <h2 class="cards-h2">Our Plumbing Expertise</h2>
         <p class="cards-p">From urgent leaks to planned installations, our certified expertise<br>covers all your plumbing needs with precision and care.</p>
 
@@ -132,10 +123,10 @@
         <h2 class="footer-wordmark">STARKWATER</h2>
 
         <div class="footer-info">
-            <article class="footer-brand" aria-label="Stark Water Plumbing">
+            <a class="footer-brand" href="#" aria-label="Back to top: Stark Water Plumbing">
                 <i class="footer-brand-icon">S</i>
                 <p>STARKWATER<br>PLUMBING</p>
-            </article>
+            </a>
 
             <section class="footer-column">
                 <h3>ADDRESS</h3>
@@ -162,5 +153,8 @@
             <a href="https://www.wix.com/?experimentsoff=specs.thunderbolt.viewport_hydration_extended_react_18" target="_blank"><p class="Wix">Wix</p></a>
         </div>
     </footer>
+
+
+    <script src="app.js"></script>
 </body>
 </html>

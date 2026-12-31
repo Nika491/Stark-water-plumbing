@@ -68,6 +68,11 @@ nav {
     text-decoration: none;
 }
 
+h1:hover {
+    text-decoration: underline;
+    text-decoration-color: #FF5706;
+}
+
 article p {
     margin-left: 80px;
     font-size: 20px;
@@ -78,6 +83,11 @@ article p {
     align-items: center;
     gap: 10px;
     margin-left: 20px;
+}
+
+.icon-and-p a {
+    text-decoration: none;
+    color: black;
 }
 
 .logo-icon {
@@ -155,6 +165,7 @@ article p {
 
 .cards {
     background-color: #E8E1DE;
+    scroll-margin-top: 80px;
 }
 
 .cards-h2 {
@@ -387,6 +398,7 @@ footer {
     gap: 12px;
     width: fit-content;
     color: white;
+    text-decoration: none;
 }
 
 .footer-brand-icon {
